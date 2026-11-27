@@ -1,0 +1,6 @@
+# Agentware 2026 hackathon metadata for Sentinel.
+
+[agent]
+name = "Sentinel"
+track = "T5 Developer Workflow"
+pitch = "An agent that watches a repo for new pull requests, reads the diff, runs the tests, performs a security-focused review, and posts line comments — then stops. It never merges, never pushes, never spends."

@@ -1,0 +1,1 @@
+{"name":"vuln-repo","private":true,"scripts":{"test":"node --test"},"type":"module","version":"0.1.0"}
