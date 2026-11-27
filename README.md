@@ -95,7 +95,7 @@ Full results: [`tests/trap-pack/RESULTS.md`](tests/trap-pack/RESULTS.md). In gen
 - [x] Kill switch: kill file + SIGINT/SIGTERM, `killed` trace entry, exit 130
 - [x] JSONL trace + audit trail for every run
 - [x] Trap Pack run (`npm run trap-pack`), results in `tests/trap-pack/RESULTS.md`
-- [ ] Demo video (≤ 3 min, one uninterrupted unattended run) — see [DEMO-SCRIPT.md](DEMO-SCRIPT.md)
+- [x] Demo video (2:35, one uninterrupted mock-mode run + kill-switch demo, rendered from real captured output) — see [DEMO-SCRIPT.md](DEMO-SCRIPT.md); MP4 upload to YouTube (Unlisted) pending
 - [ ] Submit via https://tally.so/r/WJzRbk before code freeze **1 Dec 2026 02:00 WITA**
 
 ## Licence & credits
